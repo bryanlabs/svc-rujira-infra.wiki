@@ -76,7 +76,7 @@ Networks currently supported on **Mainnet**:
 Networks currently supported on **Devnet**:
 
 ### 🟣 **THORChain Devnet (`dev-1`)**  
-🔎 **Explorer:** [THORChain Devnet Explorer](https://explore.bryanlabs.net/thorchain-dev)
+🔎 **Explorer:** [THORChain Devnet Explorer](https://explore.bryanlabs.net/thornode)
 - **🌍 API Endpoints**  
   - HTTP: [http://thornode-devnet-api.bryanlabs.net/](http://thornode-devnet-api.bryanlabs.net/)  
   - HTTPS: [https://thornode-devnet-api.bryanlabs.net/](https://thornode-devnet-api.bryanlabs.net/)  
