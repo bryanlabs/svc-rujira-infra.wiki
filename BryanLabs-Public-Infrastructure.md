@@ -2,7 +2,7 @@
 Networks currently supported on **Mainnet**:
 
 ### 🟣 **THORChain (`thorchain-1`)**  
-🔎 **Explorer:** [THORChain Explorer](https://explore.bryanlabs.net/thorchain)
+<!-- 🔎 **Explorer:** [THORChain Explorer](https://explore.bryanlabs.net/thorchain) -->
 - **🌍 API Endpoints**  
   - HTTP: [http://thornode-mainnet-api.bryanlabs.net/](http://thornode-mainnet-api.bryanlabs.net/)  
   - HTTPS: [https://thornode-mainnet-api.bryanlabs.net/](https://thornode-mainnet-api.bryanlabs.net/)  
