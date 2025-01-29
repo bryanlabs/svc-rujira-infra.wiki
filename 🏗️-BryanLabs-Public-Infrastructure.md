@@ -1,8 +1,3 @@
-
-🚀 **Supporting 50+ blockchain networks** with reliable API, RPC, and gRPC endpoints.
-
----
-
 ## 🌍 **Mainnet Endpoints**  
 Networks currently supported on **Mainnet**:
 
