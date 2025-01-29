@@ -2,7 +2,7 @@
 Networks currently supported on **Mainnet**:
 
 ### 🟣 **THORChain (`thorchain-1`)**  
-🔎 **Explorer:** [[THORChain Explorer](https://explore.bryanlabs.net/thorchain)](https://explore.bryanlabs.net/thorchain)  
+🔎 **Explorer:** [THORChain Explorer](https://explore.bryanlabs.net/thorchain)
 - **🌍 API Endpoints**  
   - HTTP: [http://thornode-mainnet-api.bryanlabs.net/](http://thornode-mainnet-api.bryanlabs.net/)  
   - HTTPS: [https://thornode-mainnet-api.bryanlabs.net/](https://thornode-mainnet-api.bryanlabs.net/)  
@@ -16,7 +16,7 @@ Networks currently supported on **Mainnet**:
   ```
 
 ### 🔵 **Kujira (`kaiyo-1`)**  
-🔎 **Explorer:** [[Kujira Explorer](https://explore.bryanlabs.net/kujira)](https://explore.bryanlabs.net/kujira)  
+🔎 **Explorer:** [Kujira Explorer](https://explore.bryanlabs.net/kujira)
 - **🌍 API Endpoints**  
   - HTTP: [http://kujira-api.bryanlabs.net/](http://kujira-api.bryanlabs.net/)  
   - HTTPS: [https://kujira-api.bryanlabs.net/](https://kujira-api.bryanlabs.net/)  
@@ -30,7 +30,7 @@ Networks currently supported on **Mainnet**:
   ```
 
 ### 🟠 **Osmosis (`osmosis-1`)**  
-🔎 **Explorer:** [[Osmosis Explorer](https://explore.bryanlabs.net/osmosis)](https://explore.bryanlabs.net/osmosis)  
+🔎 **Explorer:** [Osmosis Explorer](https://explore.bryanlabs.net/osmosis)
 - **🌍 API Endpoints**  
   - HTTP: [http://osmosis-api.bryanlabs.net/](http://osmosis-api.bryanlabs.net/)  
   - HTTPS: [https://osmosis-api.bryanlabs.net/](https://osmosis-api.bryanlabs.net/)  
@@ -57,7 +57,7 @@ Networks currently supported on **Mainnet**:
   ```
 
 ### 🟢 **Odin (`odin-mainnet-freya`)**  
-🔎 **Explorer:** [[Odin Explorer](https://explore.bryanlabs.net/odin)](https://explore.bryanlabs.net/odin)  
+🔎 **Explorer:** [Odin Explorer](https://explore.bryanlabs.net/odin)
 - **🌍 API Endpoints**  
   - HTTP: [http://odin-api.bryanlabs.net/](http://odin-api.bryanlabs.net/)  
   - HTTPS: [https://odin-api.bryanlabs.net/](https://odin-api.bryanlabs.net/)  
@@ -76,7 +76,7 @@ Networks currently supported on **Mainnet**:
 Networks currently supported on **Devnet**:
 
 ### 🟣 **THORChain Devnet (`dev-1`)**  
-🔎 **Explorer:** [[THORChain Devnet Explorer](https://explore.bryanlabs.net/thorchain-dev)](https://explore.bryanlabs.net/thorchain-dev)  
+🔎 **Explorer:** [THORChain Devnet Explorer](https://explore.bryanlabs.net/thorchain-dev)
 - **🌍 API Endpoints**  
   - HTTP: [http://thornode-devnet-api.bryanlabs.net/](http://thornode-devnet-api.bryanlabs.net/)  
   - HTTPS: [https://thornode-devnet-api.bryanlabs.net/](https://thornode-devnet-api.bryanlabs.net/)  
