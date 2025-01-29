@@ -1,9 +1,3 @@
-# 🌐 Rujira Services Provided by Bryanlabs
-
-This page provides the latest API, GRPC, and RPC endpoints for **Devnet (`dev-1`)** and **Mainnet (`thorchain-1`)**.
-
----
-
 ## 📢 Devnet Endpoint Updates (Chain ID: `dev-1`)
 
 ### 🌍 API Endpoints
