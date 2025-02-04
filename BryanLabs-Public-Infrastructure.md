@@ -45,15 +45,15 @@ Networks currently supported on **Mainnet**:
 
 ### 🔴 **Cosmos Hub (`cosmoshub-4`)**  
 - **🌍 API Endpoints**  
-  - HTTP: [http://cosmos-api.bryanlabs.net/](http://cosmos-api.bryanlabs.net/)  
-  - HTTPS: [https://cosmos-api.bryanlabs.net/](https://cosmos-api.bryanlabs.net/)  
+  - HTTP: [http://gaia-api.bryanlabs.net/](http://gaia-api.bryanlabs.net/)  
+  - HTTPS: [https://gaia-api.bryanlabs.net/](https://gaia-api.bryanlabs.net/)  
 - **⚙️ RPC Endpoints**  
-  - HTTP: [http://cosmos-rpc.bryanlabs.net/](http://cosmos-rpc.bryanlabs.net/)  
-  - HTTPS: [https://cosmos-rpc.bryanlabs.net/](https://cosmos-rpc.bryanlabs.net/)  
+  - HTTP: [http://gaia-rpc.bryanlabs.net/](http://gaia-rpc.bryanlabs.net/)  
+  - HTTPS: [https://gaia-rpc.bryanlabs.net/](https://gaia-rpc.bryanlabs.net/)  
 - **🛠 gRPC Endpoints**  
   ```bash
-  grpcurl -plaintext cosmos-mainnet-grpc.bryanlabs.net:80 list
-  grpcurl cosmos-mainnet-grpc.bryanlabs.net:443 list
+  grpcurl -plaintext gaia-grpc.bryanlabs.net:80 list
+  grpcurl gaia-grpc.bryanlabs.net:443 list
   ```
 
 ### 🟢 **Odin (`odin-mainnet-freya`)**  
