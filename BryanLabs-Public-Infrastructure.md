@@ -88,7 +88,7 @@ Networks currently supported on **Devnet**:
   grpcurl -plaintext thornode-devnet-grpc.bryanlabs.net:80 list
   grpcurl thornode-devnet-grpc.bryanlabs.net:443 list
   ```
-- **Snapshots**
+- **📸 Snapshots**
   ```bash
   curl https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json
   curl https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz
