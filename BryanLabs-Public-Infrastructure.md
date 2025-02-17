@@ -88,11 +88,16 @@ Networks currently supported on **Devnet**:
   grpcurl -plaintext thornode-devnet-grpc.bryanlabs.net:80 list
   grpcurl thornode-devnet-grpc.bryanlabs.net:443 list
   ```
+- **p2p**
+  ```bash
+  tmp2p v e460cd5595f1611e979f737273cdc70921c8ee56@a513fd1d79c394edaadc93e4bfeebfd8-eaa425b4365d8631.elb.us-east-1.amazonaws.com:27146
+  ```
 - **📸 Snapshots**
   ```bash
   curl https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json
   curl https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz
   ```
+
 
 
 ### 🔵 **Kujira Devnet (`kujira-dev-1`)**  
