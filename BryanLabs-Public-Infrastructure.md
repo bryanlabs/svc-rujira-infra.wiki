@@ -104,8 +104,18 @@ Networks currently supported on **Devnet**:
 | -------- | ------- | ---- | ---- | ---- |
 | 1340900  | 3.3.0   | 5a3cffeddca8c760b362057cae94dab1abcbde12 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
 
+Use the table above for reference
 
-
+1. Check out the Git SHA
+```bash
+git checkout 5a3cffeddca8c760b362057cae94dab1abcbde12
+```
+2. Build the docker image
+```bash
+BUILDTAG=stagenet make docker-gitlab-build
+```
+3. Deploy new docker image
+4. Restore new genesis and snapshot
 
 ### 🔵 **Kujira Devnet (`kujira-dev-1`)**  
 - **🌍 API Endpoints**  
