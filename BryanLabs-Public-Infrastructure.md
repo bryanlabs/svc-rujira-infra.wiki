@@ -98,9 +98,11 @@ Networks currently supported on **Devnet**:
   curl https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz
   ```
 - **Node Deployment**
-| Height    | Version | Git Sha | Genesis URL | Snapshot URL|
+
+
+| Height    | Version | Git SHA | Genesis URL | Snapshot URL|
 | -------- | ------- | ---- | ---- | ---- |
-| 1340900  | 3.3.0   | 5a3cffeddca8c760b362057cae94dab1abcbde12 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snaphsor](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
+| 1340900  | 3.3.0   | 5a3cffeddca8c760b362057cae94dab1abcbde12 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
 
 
 
