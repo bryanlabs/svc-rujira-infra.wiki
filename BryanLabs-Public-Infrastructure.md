@@ -102,7 +102,7 @@ Networks currently supported on **Devnet**:
 
 | HEIGHT    | VERSION | GIT_SHA | GENESI_URL | SSNAPSHOT_URL|
 | -------- | ------- | ---- | ---- | ---- |
-| 1340900  | 3.3.0   | 5a3cffeddca8c760b362057cae94dab1abcbde12 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
+| 1340900  | 3.3.0   | 63e665476 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
 
 Use the table above for reference
 
