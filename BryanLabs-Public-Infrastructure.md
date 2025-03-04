@@ -90,7 +90,7 @@ Networks currently supported on **Devnet**:
   ```
 - **p2p**
   ```bash
-  tmp2p v e460cd5595f1611e979f737273cdc70921c8ee56@a513fd1d79c394edaadc93e4bfeebfd8-eaa425b4365d8631.elb.us-east-1.amazonaws.com:27146
+  tmp2p v e460cd5595f1611e979f737273cdc70921c8ee56@thornode-devnet-p2p.bryanlabs.net:27146
   ```
 - **📸 Snapshots**
   ```bash
