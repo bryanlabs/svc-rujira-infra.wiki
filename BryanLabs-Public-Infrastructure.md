@@ -25,8 +25,8 @@ Networks currently supported on **Mainnet**:
   - HTTPS: [https://kujira-rpc.bryanlabs.net/](https://kujira-rpc.bryanlabs.net/)  
 - **🛠 gRPC Endpoints**  
   ```bash
-  grpcurl -plaintext kujira-mainnet-grpc.bryanlabs.net:80 list
-  grpcurl kujira-mainnet-grpc.bryanlabs.net:443 list
+  grpcurl -plaintext kujira-grpc.bryanlabs.net:80 list
+  grpcurl kujira-grpc.bryanlabs.net:443 list
   ```
 
 ### 🟠 **Osmosis (`osmosis-1`)**  
