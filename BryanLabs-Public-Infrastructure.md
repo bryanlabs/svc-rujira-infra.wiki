@@ -100,10 +100,10 @@ Networks currently supported on **Devnet**:
 - **Node Deployment**
 
 
-| HEIGHT    | VERSION | GIT_SHA | GENESI_URL | SSNAPSHOT_URL|
-| -------- | ------- | ---- | ---- | ---- |
-| 1340900  | 3.3.0   | 63e665476 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2025-02-14.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-02-14.tgz) |
-| 2190000  | 3.4.0   | b24f32e61 | [Genesis](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/genesis-2190000.json) | [Snapshot](https://bryanlabs-9792374.s3.us-west-2.amazonaws.com/snapshot-2025-04-04.tgz) |
+| HEIGHT | VERSION | GENESIS_URL | GENESIS_SHA256 |
+|--------|---------|-------------|----------------|
+| 1      | 3.5.0   | [Genesis](https://bryanlabs-public.s3.amazonaws.com/thornode/genesis/genesis-2025-05-03.json) | 64eb4693c261a93e1ed8b3ab8f1642ad7f5c1ba51bef03943209cd479017bc48 |
+
 
 Use the table above for reference
 
