@@ -29,19 +29,25 @@ Networks currently supported on **Mainnet**:
   grpcurl kujira-grpc.bryanlabs.net:443 list
   ```
 
-### 🟠 **Osmosis (`osmosis-1`)**  
-🔎 **Explorer:** [Osmosis Explorer](https://explore.bryanlabs.net/osmosis)
-- **🌍 API Endpoints**  
-  - HTTP: [http://osmosis-api.bryanlabs.net/](http://osmosis-api.bryanlabs.net/)  
-  - HTTPS: [https://osmosis-api.bryanlabs.net/](https://osmosis-api.bryanlabs.net/)  
-- **⚙️ RPC Endpoints**  
-  - HTTP: [http://osmosis-rpc.bryanlabs.net/](http://osmosis-rpc.bryanlabs.net/)  
-  - HTTPS: [https://osmosis-rpc.bryanlabs.net/](https://osmosis-rpc.bryanlabs.net/)  
-- **🛠 gRPC Endpoints**  
+### 🟡 **Noble (`noble-1`)**
+
+🔎 **Explorer:** [Noble Explorer](https://explore.bryanlabs.net/noble)
+
+* **🌍 API Endpoints**
+
+  * HTTP: [http://noble-api.bryanlabs.net/](http://noble-api.bryanlabs.net/)
+  * HTTPS: [https://noble-api.bryanlabs.net/](https://noble-api.bryanlabs.net/)
+* **⚙️ RPC Endpoints**
+
+  * HTTP: [http://noble-rpc.bryanlabs.net/](http://noble-rpc.bryanlabs.net/)
+  * HTTPS: [https://noble-rpc.bryanlabs.net/](https://noble-rpc.bryanlabs.net/)
+* **🛠 gRPC Endpoints**
+
   ```bash
-  grpcurl -plaintext osmosis-mainnet-grpc.bryanlabs.net:80 list
-  grpcurl osmosis-mainnet-grpc.bryanlabs.net:443 list
+  grpcurl -plaintext noble-grpc.bryanlabs.net:80 list
+  grpcurl noble-grpc.bryanlabs.net:443 list
   ```
+
 
 ### 🔴 **Cosmos Hub (`cosmoshub-4`)**  
 - **🌍 API Endpoints**  
@@ -54,20 +60,6 @@ Networks currently supported on **Mainnet**:
   ```bash
   grpcurl -plaintext gaia-grpc.bryanlabs.net:80 list
   grpcurl gaia-grpc.bryanlabs.net:443 list
-  ```
-
-### 🟢 **Odin (`odin-mainnet-freya`)**  
-🔎 **Explorer:** [Odin Explorer](https://explore.bryanlabs.net/odin)
-- **🌍 API Endpoints**  
-  - HTTP: [http://odin-api.bryanlabs.net/](http://odin-api.bryanlabs.net/)  
-  - HTTPS: [https://odin-api.bryanlabs.net/](https://odin-api.bryanlabs.net/)  
-- **⚙️ RPC Endpoints**  
-  - HTTP: [http://odin-rpc.bryanlabs.net/](http://odin-rpc.bryanlabs.net/)  
-  - HTTPS: [https://odin-rpc.bryanlabs.net/](https://odin-rpc.bryanlabs.net/)  
-- **🛠 gRPC Endpoints**  
-  ```bash
-  grpcurl -plaintext odin-mainnet-grpc.bryanlabs.net:80 list
-  grpcurl odin-mainnet-grpc.bryanlabs.net:443 list
   ```
 
 ---
@@ -123,17 +115,4 @@ Download genesis file using GENESIS_URL and replace your current genesis.
 Download snapshot file using SNAPSHOT_URL and restore it on your node.
 
 6. Start node
-
-### 🔵 **Kujira Devnet (`kujira-dev-1`)**  
-- **🌍 API Endpoints**  
-  - HTTP: [http://kujira-dev-api.bryanlabs.net/](http://kujira-dev-api.bryanlabs.net/)  
-  - HTTPS: [https://kujira-dev-api.bryanlabs.net/](https://kujira-dev-api.bryanlabs.net/)  
-- **⚙️ RPC Endpoints**  
-  - HTTP: [http://kujira-dev-rpc.bryanlabs.net/](http://kujira-dev-rpc.bryanlabs.net/)  
-  - HTTPS: [https://kujira-dev-rpc.bryanlabs.net/](https://kujira-dev-rpc.bryanlabs.net/)  
-- **🛠 gRPC Endpoints**  
-  ```bash
-  grpcurl -plaintext kujira-dev-grpc.bryanlabs.net:80 list
-  grpcurl kujira-dev-grpc.bryanlabs.net:443 list
-  ```
 
