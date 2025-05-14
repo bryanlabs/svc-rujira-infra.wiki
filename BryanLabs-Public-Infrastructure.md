@@ -92,9 +92,10 @@ Networks currently supported on **Devnet**:
 - **Node Deployment**
 
 
-| HEIGHT | VERSION | GENESIS_URL | GENESIS_SHA256 |
-|--------|---------|-------------|----------------|
-| 1      | 3.5.0   | [Genesis](https://bryanlabs-public.s3.amazonaws.com/thornode/genesis/genesis-2025-05-03.json) | 64eb4693c261a93e1ed8b3ab8f1642ad7f5c1ba51bef03943209cd479017bc48 |
+| HEIGHT   | VERSION | GENESIS_URL                                                                                     | GENESIS_SHA256                                                          |
+|----------|---------|--------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| 168500   | 3.6.0   | [Genesis](https://bryanlabs-public.s3.amazonaws.com/thornode/genesis/genesis-2025-05-14.json)   | 81a10ccb249da5391428c0cc24f27e815abee2ebb7d66edf510b2a554097785d       |
+
 
 
 Use the table above for reference
